@@ -2,8 +2,8 @@
 
 In order to install DayZ Loot Editor on your computer, the following conditions must be met:
 
-:heavy_check_mark: Windows 7 or higher must be installed  
-:heavy_check_mark: .NET Framework 4.7.2  
+:heavy_check_mark: Windows 7 SP 1 (or higher)  
+:heavy_check_mark: .NET Framework 4.7
 
 ## Installation
 
