@@ -1,1 +1,2 @@
-Always look on the bright side of life!
+[1) Home](https://github.com/ojemineh/DayZLootEdit/wiki)
+[2) Installation](https://github.com/ojemineh/DayZLootEdit/wiki/Installation)
