@@ -1,4 +1,4 @@
-## Preconditions
+## Conditions
 
 In order to install DayZ Loot Editor on your computer, the following conditions must be met:
 
