@@ -15,4 +15,4 @@ In order to install DayZ Loot Editor on your computer, the following conditions 
 
 ## Starting
 
-Double click on "DayZLootEdit.exe" - have fun :wink:
+Double click on `DayZLootEdit.exe` - have fun :wink:
