@@ -7,7 +7,7 @@ In order to install DayZ Loot Editor on your computer, the following conditions 
 
 ## Installation
 
-:one: Download the latest version from the [releases page](https://github.com/ojemineh/DayZLootEdit/releases) (you need only 'DayZLootEdit.zip').  
+:one: Download the latest version from the [releases page](https://github.com/ojemineh/DayZLootEdit/releases) (you only need 'DayZLootEdit.zip').  
 :two: When the download is complete, extract the zip file to the desired location (i.e. Desktop).  
 
 :hash: (Optional) Right click the .exe file and choose 'pin to start'.  
